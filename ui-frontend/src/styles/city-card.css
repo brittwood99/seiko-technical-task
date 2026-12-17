@@ -1,0 +1,198 @@
+/* Unified compact city card (Saved Cities & Search Results) */
+
+.city-card {
+  width: 100%;
+  display: flex;
+  align-items: stretch;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg-surface);
+  overflow: hidden;
+}
+
+.city-card:hover {
+  border-color: var(--border-strong);
+  background: var(--bg-subtle);
+}
+
+.city-card.is-selected {
+  border-color: var(--border-selected);
+  box-shadow: inset 0 0 0 1px var(--border-selected);
+  background: var(--bg-selected);
+}
+
+.city-card__select {
+  flex: 1;
+  min-width: 0;
+  min-height: 44px;
+  padding: 0.75rem 0.875rem;
+  border: 0;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  text-align: left;
+  cursor: pointer;
+}
+
+.city-card__select:active {
+  background: var(--bg-active);
+}
+
+.city-card.is-selected .city-card__select:active {
+  background: var(--bg-selected-hover);
+}
+
+.city-card__main {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.15rem;
+}
+
+.city-card__title-row {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  flex-wrap: wrap;
+}
+
+.city-card__name {
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--text-primary);
+}
+
+.city-card__saved-tag {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--accent-tag-text);
+  background: var(--accent-tag-bg);
+  padding: 0.05rem 0.45rem;
+  border-radius: 4px;
+}
+
+.city-card__note {
+  margin: 0.1rem 0;
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.35;
+  color: var(--text-note);
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  word-break: break-word;
+}
+
+.city-card__meta {
+  font-size: 0.8125rem;
+  color: var(--text-secondary);
+}
+
+.city-card__right {
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.15rem;
+}
+
+.city-card__weather {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.city-card__temp-col {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  line-height: 1.15;
+}
+
+.city-card__temp {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.city-card__desc {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  text-transform: capitalize;
+  text-align: right;
+}
+
+.city-card__time {
+  margin-top: 0.15rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  white-space: nowrap;
+}
+
+.city-card__side-actions {
+  flex-shrink: 0;
+  display: flex;
+  align-items: stretch;
+}
+
+.city-card__audio-btn,
+.city-card__edit-btn {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  border-left: 1px solid var(--border-subtle);
+  background: transparent;
+  color: var(--text-secondary);
+  cursor: pointer;
+}
+
+.city-card__audio-btn:hover:not(:disabled),
+.city-card__edit-btn:hover {
+  background: var(--bg-active);
+  color: var(--text-primary);
+}
+
+.city-card__audio-btn:active:not(:disabled),
+.city-card__edit-btn:active {
+  background: var(--border);
+  color: var(--text-primary);
+}
+
+.city-card.is-selected .city-card__audio-btn,
+.city-card.is-selected .city-card__edit-btn {
+  border-left-color: var(--border-selected);
+}
+
+.city-card.is-selected .city-card__audio-btn:hover:not(:disabled),
+.city-card.is-selected .city-card__edit-btn:hover {
+  background: var(--bg-selected-hover);
+  color: var(--text-primary);
+}
+
+.city-card.is-selected .city-card__audio-btn:active:not(:disabled),
+.city-card.is-selected .city-card__edit-btn:active {
+  background: var(--bg-selected-active);
+}
+
+.city-card__audio-btn.is-speaking,
+.city-card.is-selected .city-card__audio-btn.is-speaking {
+  background: var(--accent-btn);
+  color: var(--accent-contrast);
+}
+
+.city-card__audio-btn.is-speaking:hover:not(:disabled),
+.city-card.is-selected .city-card__audio-btn.is-speaking:hover:not(:disabled) {
+  background: var(--accent-btn-hover);
+  color: var(--accent-contrast);
+}

@@ -1,0 +1,119 @@
+/* Always-visible top Accessibility bar */
+
+.a11y-bar {
+  width: 100%;
+  border-bottom: 1px solid var(--border);
+  background: var(--bg-surface);
+}
+
+.a11y-bar__inner {
+  max-width: 78rem;
+  margin: 0 auto;
+  padding: 0.5rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.a11y-bar__inner.is-wrapped {
+  align-items: flex-start;
+}
+
+.a11y-bar__groups {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1.25rem;
+  flex-wrap: wrap;
+}
+
+.a11y-bar__inner.is-wrapped .a11y-bar__groups {
+  justify-content: flex-start;
+}
+
+.a11y-bar__groups.is-collapsed {
+  overflow: hidden;
+}
+
+.a11y-bar__toggle {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0;
+  border: 1px solid var(--accent-btn-border);
+  border-radius: 8px;
+  background: var(--accent-btn);
+  color: var(--accent-contrast);
+  cursor: pointer;
+}
+
+.a11y-bar__toggle:hover {
+  background: var(--accent-btn-hover);
+}
+
+.a11y-bar__toggle:active {
+  background: var(--accent-btn-active);
+}
+
+.a11y-bar__chevron {
+  display: block;
+}
+
+.a11y-bar__chevron.is-open {
+  transform: rotate(180deg);
+}
+
+.a11y-group {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+}
+
+.a11y-segmented {
+  display: inline-flex;
+  gap: 3px;
+  padding: 3px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg-subtle);
+}
+
+.a11y-segmented__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0.3rem 0.75rem;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--text-primary);
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.a11y-segmented__btn:hover {
+  background: var(--bg-hover);
+}
+
+.a11y-segmented__btn:active {
+  background: var(--bg-active);
+}
+
+.a11y-segmented__btn.is-active {
+  background: var(--accent-btn);
+  color: var(--accent-contrast);
+  box-shadow: inset 0 0 0 1px var(--accent-btn-border);
+}
+
+.a11y-segmented__btn.is-active:hover {
+  background: var(--accent-btn-hover);
+}

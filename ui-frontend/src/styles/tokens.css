@@ -1,0 +1,144 @@
+:root {
+  font-size: 87.5%;
+  color-scheme: light;
+  --bg-page: #F3F4F6;
+  --bg-surface: #FFFFFF;
+  --bg-subtle: #F9FAFB;
+  --bg-hover: #F3F4F6;
+  --bg-active: #E5E7EB;
+  --bg-selected: #FEFCE8;
+  --bg-selected-hover: #FEF9C3;
+  --bg-selected-active: #FEF08A;
+  --bg-disabled: #E5E7EB;
+  --border: #D1D5DB;
+  --border-subtle: #E5E7EB;
+  --border-strong: #6B7280;
+  --border-hover: #374151;
+  --border-selected: #111827;
+  --text-primary: #111827;
+  --text-secondary: #374151;
+  --text-note: #1F2937;
+  --accent-btn: #FACC15;
+  --accent-btn-border: #111827;
+  --accent-btn-hover: #EAB308;
+  --accent-btn-active: #CA8A04;
+  --accent-contrast: #111827;
+  --accent-text: #111827;
+  --accent-text-hover: #000000;
+  --accent-tag-bg: #111827;
+  --accent-tag-text: #FACC15;
+  --danger: #B91C1C;
+  --danger-hover-bg: #FEF2F2;
+  --danger-hover-text: #991B1B;
+  --danger-active-bg: #FEE2E2;
+  --danger-active-text: #7F1D1D;
+  --focus-ring: #111827;
+  --backdrop: rgba(17, 24, 39, 0.5);
+  --shadow-dialog: 0 12px 32px rgba(17, 24, 39, 0.22);
+}
+
+:root[data-font-size="small"] {
+  font-size: 87.5%;
+}
+
+:root[data-font-size="medium"] {
+  font-size: 100%;
+}
+
+:root[data-font-size="large"] {
+  font-size: 115%;
+}
+
+:root[data-font-size="xlarge"] {
+  font-size: 130%;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg-page: #0B0F17;
+  --bg-surface: #161B26;
+  --bg-subtle: #111620;
+  --bg-hover: #222938;
+  --bg-active: #2E374A;
+  --bg-selected: #29230E;
+  --bg-selected-hover: #362E12;
+  --bg-selected-active: #453B16;
+  --bg-disabled: #2A3140;
+  --border: #333B4D;
+  --border-subtle: #2A3140;
+  --border-strong: #6B7280;
+  --border-hover: #9CA3AF;
+  --border-selected: #FACC15;
+  --text-primary: #F9FAFB;
+  --text-secondary: #D1D5DB;
+  --text-note: #E5E7EB;
+  --accent-btn: #FACC15;
+  --accent-btn-border: #FACC15;
+  --accent-btn-hover: #FDE047;
+  --accent-btn-active: #EAB308;
+  --accent-contrast: #111827;
+  --accent-text: #FDE047;
+  --accent-text-hover: #FEF08A;
+  --accent-tag-bg: #FACC15;
+  --accent-tag-text: #111827;
+  --danger: #F87171;
+  --danger-hover-bg: #450A0A;
+  --danger-hover-text: #FCA5A5;
+  --danger-active-bg: #7F1D1D;
+  --danger-active-text: #FECACA;
+  --focus-ring: #FACC15;
+  --backdrop: rgba(0, 0, 0, 0.75);
+  --shadow-dialog: 0 12px 32px rgba(0, 0, 0, 0.6);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  line-height: 1.5;
+  color: var(--text-primary);
+  background: var(--bg-page);
+  margin: 0;
+  padding: 0;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-main {
+  width: 100%;
+  max-width: 78rem;
+  margin: 0 auto;
+  padding: 1.25rem 1.5rem 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}

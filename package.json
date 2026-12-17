@@ -1,0 +1,16 @@
+{
+  "name": "seiko-technical-task",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "api-backend",
+    "ui-frontend"
+  ],
+  "scripts": {
+    "build:frontend": "npm run build --workspace=ui-frontend",
+    "build": "npm run build --workspace=ui-frontend",
+    "lint": "npm run lint --workspace=ui-frontend",
+    "dev": "npm run build --workspace=ui-frontend && npm run start --workspace=api-backend",
+    "start": "npm run start --workspace=api-backend"
+  }
+}

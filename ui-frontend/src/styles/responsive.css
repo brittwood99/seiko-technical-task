@@ -1,0 +1,71 @@
+/* Responsive breakpoints */
+
+@media (max-width: 48rem) {
+  .a11y-bar__inner {
+    padding: 0.5rem 1rem;
+    gap: 0.5rem 0.85rem;
+  }
+
+  .app-main {
+    padding: 1rem;
+  }
+
+  .city-strip__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 36rem) {
+  .selected-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.65rem 0.75rem;
+    padding: 0.85rem 1rem;
+  }
+
+  .selected-bar__left {
+    gap: 0.5rem;
+  }
+
+  .selected-bar h2 {
+    font-size: 1.15rem;
+  }
+
+  .selected-bar__actions {
+    justify-content: flex-end;
+  }
+
+  .selected-bar__actions .dialog-btn:not(.dialog-btn--icon) {
+    padding: 0.4rem 0.75rem;
+    white-space: nowrap;
+  }
+
+  .flip-clock--large .flip-clock__panels {
+    gap: 0.18rem;
+  }
+
+  .flip-clock--large .flip-clock__sep {
+    font-size: 1.05rem;
+  }
+
+  .flip-clock--large .flip-tile {
+    width: 2.1rem;
+    height: 2.2rem;
+    font-size: 1.05rem;
+    border-radius: 5px;
+  }
+
+  .inline-search {
+    padding: 0.65rem 0.75rem;
+  }
+
+  .inline-search__submit {
+    padding: 0.45rem 0.75rem;
+  }
+
+  :root[data-font-size="xlarge"] .inline-search__controls {
+    flex-wrap: wrap;
+  }
+}

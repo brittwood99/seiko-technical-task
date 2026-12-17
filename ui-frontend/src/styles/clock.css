@@ -1,0 +1,79 @@
+/* Shadowed live digital clock tiles */
+
+.flip-clock {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.flip-clock__panels {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.22rem;
+  font-family: ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.flip-clock__sep {
+  font-weight: 800;
+  color: var(--text-primary);
+  line-height: 1;
+  user-select: none;
+}
+
+.flip-clock--large .flip-clock__panels {
+  gap: 0.32rem;
+}
+
+.flip-clock--large .flip-clock__sep {
+  font-size: 1.5rem;
+}
+
+.flip-clock--compact .flip-clock__panels {
+  gap: 0.18rem;
+}
+
+.flip-clock--compact .flip-clock__sep {
+  font-size: 0.95rem;
+}
+
+.flip-clock__date {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  letter-spacing: 0.02em;
+}
+
+.flip-tile {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  background: #111827;
+  color: #FFFFFF;
+  border: 1px solid #273042;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.28);
+  font-weight: 800;
+  line-height: 1;
+  user-select: none;
+}
+
+.flip-tile--accent {
+  color: #FACC15;
+  border-color: #423A14;
+}
+
+.flip-clock--large .flip-tile {
+  width: 2.9rem;
+  height: 2.95rem;
+  font-size: 1.5rem;
+  border-radius: 7px;
+}
+
+.flip-clock--compact .flip-tile {
+  width: 2rem;
+  height: 2rem;
+  font-size: 0.9375rem;
+  border-radius: 5px;
+}
