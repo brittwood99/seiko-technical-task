@@ -1,5 +1,5 @@
 import { Router } from 'express';
-import { sqliteSavedCities } from './functions/storage/sqliteSavedCities';
+import { sqliteSavedCities } from './functions/sql/sqliteSavedCities';
 import { createCityRoute } from './routes/createCityRoute';
 import { deleteCityRoute } from './routes/deleteCityRoute';
 import { listCitiesRoute } from './routes/listCitiesRoute';
