@@ -24,11 +24,6 @@ export interface CreateCityInput {
 //raw sqlite row for the cities table before it is converted into a SavedCity
 export type CityRow = Record<string, unknown>;
 
-//shape of a row returned by PRAGMA table_info
-export interface TableColumn {
-  name: string;
-}
-
 //contract that sqliteSavedCities implements and internal routes expect
 export interface SavedCities {
   list(): SavedCity[];

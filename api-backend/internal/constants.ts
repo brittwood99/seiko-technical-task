@@ -19,10 +19,6 @@ export const CREATE_CITIES_TABLE_SQL = `
   )
 `;
 
-export const CITIES_TABLE_INFO_SQL = 'PRAGMA table_info(cities)';
-
-export const ADD_NOTES_COLUMN_SQL = 'ALTER TABLE cities ADD COLUMN notes TEXT';
-
 const CITY_COLUMNS = 'id, name, state, country, lat, lon, notes, created_at, updated_at';
 
 export const LIST_CITIES_SQL = `
